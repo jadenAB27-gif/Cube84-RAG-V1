@@ -1,0 +1,630 @@
+==================================================
+CUBE84 KNOWLEDGE BASE
+==================================================
+
+COMPANY OVERVIEW
+
+CUBE84 is a Salesforce consulting and technology services company that helps organizations implement, customize, integrate, and optimize Salesforce solutions. The company delivers CRM consulting, cloud services, automation, artificial intelligence solutions, and managed services for businesses across multiple industries.
+
+--------------------------------------------------
+
+COMPANY HISTORY
+
+CUBE84 was founded in 2015 in Arlington, Virginia. Beginning as a small consulting company, it has grown into an international organization with offices and employees across the United States, Canada, the United Kingdom, and India.
+
+--------------------------------------------------
+
+MISSION
+
+The mission of CUBE84 is to help organizations solve business challenges using Salesforce technologies, cloud computing, automation, and artificial intelligence. The company focuses on delivering business value while building long-term customer relationships.
+
+--------------------------------------------------
+
+CORE SERVICES
+
+CUBE84 provides the following services:
+
+• Salesforce Consulting
+• Salesforce Implementation
+• Salesforce Development
+• Salesforce Customization
+• Salesforce Administration
+• Managed Services
+• CRM Optimization
+• Data Migration
+• System Integration
+• AI Solutions
+• Workflow Automation
+• Business Intelligence
+• User Training
+• Technical Support
+
+--------------------------------------------------
+
+SALESFORCE EXPERTISE
+
+CUBE84 works with several Salesforce products including:
+
+- Sales Cloud
+- Service Cloud
+- Experience Cloud
+- Marketing Cloud
+- Data Cloud
+- Nonprofit Cloud
+- Salesforce CPQ
+- Pardot
+- Agentforce
+
+Their consultants help businesses configure, customize, and maintain these platforms according to customer requirements.
+
+--------------------------------------------------
+
+IMPLEMENTATION PROCESS
+
+A typical Salesforce implementation at CUBE84 includes:
+
+1. Business requirement gathering
+2. Solution architecture
+3. Salesforce configuration
+4. Custom development
+5. Data migration
+6. Third-party integrations
+7. Testing
+8. User acceptance testing
+9. Deployment
+10. User training
+11. Post-deployment support
+
+--------------------------------------------------
+
+SYSTEM INTEGRATION
+
+CUBE84 integrates Salesforce with external applications such as ERP systems, finance applications, healthcare platforms, education systems, payment gateways, marketing tools, communication platforms, and REST APIs.
+
+--------------------------------------------------
+
+AUTOMATION
+
+The company develops automated business processes using:
+
+- Salesforce Flows
+- Apex
+- Lightning Web Components
+- Process Automation
+- AI-powered workflows
+- Custom business applications
+
+Automation reduces manual work while improving efficiency and accuracy.
+
+--------------------------------------------------
+
+ARTIFICIAL INTELLIGENCE
+
+Artificial Intelligence is an important focus area at CUBE84.
+
+The company develops AI-powered business solutions that help organizations:
+
+- Automate repetitive work
+- Improve customer service
+- Generate business insights
+- Increase employee productivity
+- Enhance decision making
+- Build intelligent workflows
+
+--------------------------------------------------
+
+MANAGED SERVICES
+
+Managed Services include:
+
+- Salesforce Administration
+- User Management
+- Security Configuration
+- Performance Monitoring
+- Bug Fixes
+- Feature Enhancements
+- Release Management
+- Technical Support
+- System Maintenance
+
+--------------------------------------------------
+
+INDUSTRIES SERVED
+
+CUBE84 serves organizations in several industries including:
+
+- Healthcare
+- Education
+- Manufacturing
+- Banking
+- Insurance
+- Nonprofit Organizations
+- Technology Companies
+- Professional Services
+
+--------------------------------------------------
+
+GLOBAL PRESENCE
+
+CUBE84 operates internationally with offices and teams in:
+
+- Arlington, Virginia (USA)
+- Vaughan, Ontario (Canada)
+- Chennai (India)
+- Pune (India)
+
+--------------------------------------------------
+
+TEAM
+
+The company employs more than 180 professionals including:
+
+Salesforce Developers
+
+Business Analysts
+
+Project Managers
+
+Solution Architects
+
+Quality Assurance Engineers
+
+UI/UX Designers
+
+AI Engineers
+
+Marketing Professionals
+
+Human Resources
+
+Operations Teams
+
+--------------------------------------------------
+
+CLIENTS
+
+CUBE84 has successfully delivered Salesforce projects for more than 350 customers worldwide.
+
+Their consulting approach focuses on understanding business requirements before designing technical solutions.
+
+--------------------------------------------------
+
+TECHNOLOGIES
+
+Salesforce developers at CUBE84 commonly work with:
+
+Apex
+
+Lightning Web Components (LWC)
+
+Visualforce
+
+SOQL
+
+SOSL
+
+Salesforce Flow
+
+REST APIs
+
+JavaScript
+
+HTML
+
+CSS
+
+Git
+
+CI/CD
+
+Integration Platforms
+
+--------------------------------------------------
+
+COMPANY VALUES
+
+The company promotes:
+
+Innovation
+
+Continuous Learning
+
+Customer Success
+
+Teamwork
+
+Accountability
+
+Integrity
+
+Collaboration
+
+Professional Growth
+
+--------------------------------------------------
+
+WORK CULTURE
+
+Employees are encouraged to:
+
+Learn continuously
+
+Earn Salesforce certifications
+
+Share technical knowledge
+
+Participate in innovation programs
+
+Mentor teammates
+
+Develop leadership skills
+
+Collaborate across departments
+
+Focus on customer success
+
+--------------------------------------------------
+
+DISTRICT360
+
+District360 is a product developed by CUBE84.
+
+It is an AI-powered CRM platform designed for educational institutions.
+
+Its features include:
+
+Student management
+
+Communication tools
+
+Reporting dashboards
+
+Workflow automation
+
+AI-powered insights
+
+Administrative management
+
+--------------------------------------------------
+
+CAREER OPPORTUNITIES
+
+Common job roles include:
+
+Salesforce Developer
+
+Salesforce Administrator
+
+Business Analyst
+
+Project Manager
+
+Solution Architect
+
+QA Engineer
+
+AI Engineer
+
+Marketing Executive
+
+Human Resources
+
+Technical Consultant
+
+--------------------------------------------------
+
+CONSULTING APPROACH
+
+Every project generally follows these phases:
+
+Discovery
+
+Requirement Analysis
+
+Planning
+
+Solution Design
+
+Development
+
+Testing
+
+Deployment
+
+Training
+
+Support
+
+Continuous Improvement
+
+--------------------------------------------------
+
+BUSINESS OBJECTIVE
+
+CUBE84 helps organizations:
+
+Improve customer relationships
+
+Automate business processes
+
+Reduce manual work
+
+Increase operational efficiency
+
+Modernize legacy systems
+
+Adopt cloud technologies
+
+Leverage artificial intelligence
+
+Drive digital transformation
+
+--------------------------------------------------
+
+SUMMARY
+
+Founded: 2015
+
+Primary Technology: Salesforce
+
+Primary Services: Consulting, Development, AI, Automation, Managed Services
+
+Employees: 180+
+
+Customers Served: 350+
+
+Presence: USA, Canada, India, United Kingdom
+
+Focus Areas: Salesforce, CRM, AI, Automation, Cloud Computing, Digital Transformation
+
+Mission: Deliver business value through Salesforce and intelligent technology solutions.
+
+---------------------------------------------------
+
+FREQUENTLY ASKED QUESTIONS
+
+What happens once I get in touch with you?
+
+Here's exactly what you can expect when you reach out to us:
+
+Discovery Call (30 minutes): A chance to meet your dedicated Salesforce consultant and talk through your current challenges, project goals, and where you'd like to be in the future.
+
+Current State Analysis: A follow-up to understand your existing setup. We’ll review your Salesforce implementation if you have one, identify gaps, and take a deeper look at your current processes.
+
+Recommendations & Next Steps: We’ll share our findings, recommendations and a roadmap to get you where you want to be. We’ll also provide our pricing/ proposal and timelines. There’s no commitment required from you until you decide to move forward. We'll be right there to help you understand everything and  execute the plan.
+--------------------------------------------------
+How is your team typically structured for an engagement?
+
+We believe in bringing the right expertise to every project, so our teams are carefully structured to cover all your bases. We build teams around your specific needs, but here's who you'll typically work with:
+
+Solution Architect - Designs your technical vision
+Project Manager - Keeps everything on track
+Business Analysts - Translate your needs into action
+Salesforce Admins - Handle configuration and ongoing management
+Quality Analysts - Test everything built meets the requirements.
+This team approach means you get comprehensive expertise, not just one person's perspective.
+--------------------------------------------------
+How much does Salesforce consulting with CUBE84 cost?
+
+It depends on your organization size and project complexity. Rather than throw out generic numbers that might not apply to you, we prefer to understand your specific needs first and give you a customized quote with a clear action plan.
+--------------------------------------------------
+How fast can you get started?
+
+Here's where we're different from a lot of consulting firms. While many consultants make you wait weeks or even months to get started, we're built for speed. Thanks to our large team of Salesforce specialists, we can actually kickstart your project within a week of signing the contract.
+
+No lengthy onboarding delays, no waiting around wondering when things will begin. We're structured to deliver immediate action when you're ready to move forward.
+--------------------------------------------------
+Can you integrate my existing systems with my Salesforce?
+
+Absolutely! This is actually one of our specialties. We've integrated over 100 different apps, tools, and systems with Salesforce - everything from project management and document management platforms to ERP systems, marketing automation tools, and call/text applications.
+
+We use a variety of integration methods to make sure all your critical data and processes work together seamlessly. The goal is to give you a unified CRM experience where everything talks to everything else, so you're not stuck jumping between different systems all day.
+--------------------------------------------------
+What Salesforce Clouds do you support?
+
+We cover the full spectrum of Salesforce products. That includes all the core clouds you're probably familiar with: Sales Cloud, Service Cloud, Experience Cloud, Revenue Cloud/CPQ, Marketing Cloud, Pardot, Nonprofit Cloud, Nonprofit Starter Pack, Data Cloud, and Agentforce.
+
+But we don't stop there. We also have specialized consultants for other Salesforce products like Slack, Tableau, Mulesoft, Mobile Publisher, and Field Service Lightning (FSL).
+
+If it's part of the Salesforce ecosystem, we've got experts for it.
+--------------------------------------------------
+What sets CUBE84 apart from other Salesforce consulting firms?
+
+Our customers tell us they love working with us because we:
+
+Work as their extended team, not just an outside vendor
+Take a proactive, consultative approach
+Follow a structured methodology with thorough requirements gathering
+Use "click vs. code" for scalable, maintainable systems
+Work flexibly within their timelines and budgets
+Have proprietary accelerators that save time and money
+--------------------------------------------------
+What value do I get from CUBE84 as a Salesforce Crest Partner?
+
+To earn Crest Partner status, we had to meet some pretty rigorous criteria, including maintaining high customer satisfaction scores, earning advanced certifications, and demonstrating a proven track record of successful project delivery.
+
+What this means for you is that we have access to exclusive Salesforce resources and support, which translates to faster issue resolution when challenges arise. Combined with our team's 300+ certifications and experience from over 1,050 engagements, our Crest Partner status ensures you're working with a partner that's not only highly skilled but also fully committed to your success.
+--------------------------------------------------
+Founder/CEO
+
+Name: Sathappan Annamalai
+
+Title:
+Founder and Chief Executive Officer (CEO)
+
+About:
+Sathappan Annamalai founded CUBE84 in 2015 with the vision of helping organizations maximize the value of Salesforce. Under his leadership, the company has grown from a small consulting firm into an international Salesforce consulting company with offices across multiple countries.
+
+Responsibilities:
+- Defines company vision and strategy
+- Leads business growth
+- Oversees innovation initiatives
+- Builds partnerships with clients
+- Promotes a people-first company culture
+- Drives AI and Salesforce innovation
+
+Expertise:
+- Salesforce Consulting
+- CRM Strategy
+- Digital Transformation
+- Business Leadership
+- Cloud Technologies
+- Artificial Intelligence
+
+--------------------------------------------------
+
+VP OF GROWTH
+
+Name: Jennifer Fiocca
+
+Title:
+Vice President of Growth
+
+Responsibilities:
+- Leads company growth initiatives
+- Develops business development strategies
+- Builds client relationships
+- Identifies new business opportunities
+- Expands market presence
+- Supports revenue growth
+
+--------------------------------------------------
+
+VP OF SERVICE DELIVERY
+
+Name: Prabitha Ravichandran
+
+Title:
+Vice President of Service Delivery
+
+Responsibilities:
+- Oversees Salesforce project delivery
+- Ensures customer success
+- Manages consulting teams
+- Maintains project quality
+- Improves delivery processes
+- Supports enterprise implementations
+
+--------------------------------------------------
+
+VP OF OPERATIONS
+
+Name: Sunil Jith S H
+
+Title:
+Vice President of Operations
+
+Responsibilities:
+- Oversees operational excellence
+- Improves internal processes
+- Supports Salesforce consulting operations
+- Coordinates project execution
+- Manages operational efficiency
+- Helps scale company operations
+
+Technical Expertise:
+- Salesforce
+- Pardot
+- Business Operations
+- Process Improvement
+
+--------------------------------------------------
+
+VP OF DISTRICT360
+
+Name: Kathryn McKissick
+
+Title:
+Vice President, District360
+
+About:
+Kathryn McKissick leads District360, CUBE84's education-focused CRM platform. She works closely with educational organizations to improve student engagement, communication, and operational efficiency.
+
+Responsibilities:
+- Leads District360 product strategy
+- Supports education customers
+- Oversees product development
+- Drives customer adoption
+- Improves educational technology solutions
+
+--------------------------------------------------
+
+DIRECTOR OF PEOPLE, PERFORMANCE & CULTURE
+
+Name: Lina Oommen
+
+Title:
+Director of People, Performance & Culture
+
+Responsibilities:
+- Leads people and culture initiatives
+- Employee engagement
+- Talent development
+- Leadership development
+- Performance management
+- Organizational culture
+
+--------------------------------------------------
+
+DIRECTOR OF HR
+
+Name: Usha N S
+
+Title:
+Director of Human Resources
+
+Responsibilities:
+- Recruitment
+- Employee relations
+- HR operations
+- Performance management
+- Company policies
+- Talent acquisition
+
+--------------------------------------------------
+
+DIRECTOR, SALES & CLIENT ADVOCACY
+
+Name: Doug Heilbrun
+
+Title:
+Director of Sales & Client Advocacy
+
+Responsibilities:
+- Client relationship management
+- Sales strategy
+- Customer satisfaction
+- Business development
+- Account management
+
+--------------------------------------------------
+
+LEADERSHIP PHILOSOPHY
+
+The CUBE84 leadership team focuses on:
+
+• Customer Success
+• Innovation
+• Salesforce Excellence
+• Artificial Intelligence
+• Employee Growth
+• Collaboration
+• Continuous Learning
+• Operational Excellence
+• Digital Transformation
+
+--------------------------------------------------
+
+LEADERSHIP STRUCTURE
+
+Founder & CEO
+│
+├── VP of Growth
+├── VP of Service Delivery
+├── VP of Operations
+├── VP of District360
+├── Director of People, Performance & Culture
+├── Director of Human Resources
+└── Director of Sales & Client Advocacy
+
+--------------------------------------------------
